@@ -36,9 +36,9 @@
       --accent: #5b8cff;
       --accent-glow: rgba(91, 140, 255, .25);
       --border: rgba(255, 255, 255, .08);
-      --glass: rgba(255, 255, 255, .08);
-      --glass-border: rgba(255, 255, 255, .12);
-      --glass-hi: rgba(255, 255, 255, .1);
+      --glass: rgba(255, 255, 255, .16);
+      --glass-border: rgba(255, 255, 255, .24);
+      --glass-hi: rgba(255, 255, 255, .20);
       --radius: 20px;
       --font-head: 'DM Sans', system-ui, sans-serif;
       --font-body: 'DM Sans', system-ui, sans-serif;
@@ -149,7 +149,18 @@
       right: 0;
       z-index: 90;
       padding: 16px 0;
+      background: rgba(14, 17, 23, .45);
+      backdrop-filter: blur(20px) saturate(180%);
+      -webkit-backdrop-filter: blur(20px) saturate(180%);
+      border-bottom: 1px solid rgba(255, 255, 255, .12);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, .10);
       transition: background .3s, backdrop-filter .3s, padding .3s;
+    }
+
+    :root[data-theme="light"] .nav {
+      background: rgba(255, 255, 255, .60);
+      border-bottom: 1px solid rgba(14, 19, 32, .10);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, .70);
     }
 
     .nav.scrolled {
@@ -1064,7 +1075,8 @@
       border-radius: 10px;
       border: 1px solid var(--glass-border);
       background: var(--glass);
-      backdrop-filter: blur(12px) saturate(160%);
+      background-image: linear-gradient(135deg, rgba(255, 255, 255, .16), rgba(255, 255, 255, .03));
+      backdrop-filter: blur(16px) saturate(180%);
       -webkit-backdrop-filter: blur(12px) saturate(160%);
       box-shadow: inset 0 1px 0 var(--glass-hi);
       color: var(--text-muted);
@@ -1098,7 +1110,8 @@
       padding: 14px;
       border-radius: 12px;
       background: var(--glass);
-      backdrop-filter: blur(8px) saturate(150%);
+      background-image: linear-gradient(135deg, rgba(255, 255, 255, .14), rgba(255, 255, 255, .03));
+      backdrop-filter: blur(14px) saturate(180%);
       -webkit-backdrop-filter: blur(8px) saturate(150%);
       border: 1px solid var(--glass-border);
       text-align: center;
@@ -1314,6 +1327,7 @@
       border-radius: 12px;
       border: 1px solid var(--glass-border);
       background: var(--glass);
+      background-image: linear-gradient(135deg, rgba(255, 255, 255, .16), rgba(255, 255, 255, .03));
       backdrop-filter: blur(14px) saturate(160%);
       -webkit-backdrop-filter: blur(14px) saturate(160%);
       box-shadow: inset 0 1px 0 var(--glass-hi);
@@ -1673,79 +1687,6 @@
       }
     }
 
-    /* ========== CONTACT FORM ========== */
-    .contact-form-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 40px;
-      max-width: 600px;
-      margin: 0 auto;
-      text-align: left;
-      box-shadow: 0 16px 40px rgba(0, 0, 0, .2);
-    }
-
-    .contact-form-title {
-      font-family: var(--font-head);
-      font-size: 1.8rem;
-      font-weight: 800;
-      margin-bottom: 24px;
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .form-group {
-      margin-bottom: 20px;
-    }
-
-    .form-control {
-      width: 100%;
-      background: rgba(14, 17, 23, 0.4);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 14px 18px;
-      color: var(--text);
-      font-family: var(--font-body);
-      font-size: 0.95rem;
-      transition: border-color 0.3s, box-shadow 0.3s;
-    }
-
-    .form-control::placeholder {
-      color: var(--text-muted);
-    }
-
-    .form-control:focus {
-      outline: none;
-      border-color: var(--accent);
-      box-shadow: 0 0 0 3px rgba(91, 140, 255, 0.15);
-    }
-
-    textarea.form-control {
-      resize: vertical;
-      min-height: 120px;
-    }
-
-    .btn-submit {
-      width: 100%;
-      padding: 16px;
-      border: none;
-      border-radius: 12px;
-      background: var(--accent);
-      box-shadow: inset 0 1px 0 rgba(255, 255, 255, .22);
-      color: #fff;
-      font-family: var(--font-body);
-      font-size: 1.05rem;
-      font-weight: 700;
-      cursor: pointer;
-      transition: transform 0.2s, box-shadow 0.2s;
-    }
-
-    .btn-submit:hover {
-      transform: translateY(-2px);
-      box-shadow: inset 0 1px 0 rgba(255, 255, 255, .22), 0 8px 20px rgba(0, 0, 0, .3);
-    }
-
     /* ========== EDUCATION TIMELINE ========== */
     .edu-timeline {
       position: relative;
@@ -1867,9 +1808,6 @@
       }
     }
 
-    :root[data-theme="light"] .form-control {
-      background: rgba(255, 255, 255, 0.6);
-    }
     /* ========== LIQUID GLASS: floating surfaces only ========== */
     /* Glass lives on the nav, toggles, tabs, chips and buttons that float
        over content — never on content cards, text blocks or images. */
@@ -2280,7 +2218,7 @@
             <span class="lang-en">Expertise with<br>global leaders</span>
           </div>
           <div class="metric-label">
-            (Colgate-Palmolive · Lactalis · Tetra Pak)
+            (Kimberly-Clark · Kantar · Colgate · Kenvue)
           </div>
         </div>
 
@@ -2395,8 +2333,8 @@
 
       <div class="skills-tabs reveal reveal-d2" id="skillsTabs">
         <button class="skill-tab active" data-tab="bi" type="button">
-          <span class="lang-fr">BI & Viz</span>
-          <span class="lang-en">BI & Viz</span>
+          <span class="lang-fr">Data Viz &amp; Storytelling</span>
+          <span class="lang-en">Data Viz &amp; Storytelling</span>
         </button>
         <button class="skill-tab" data-tab="ai" type="button">
           <span class="lang-fr">IA & GenAI</span>
@@ -2417,6 +2355,10 @@
         <button class="skill-tab" data-tab="business" type="button">
           <span class="lang-fr">Métier</span>
           <span class="lang-en">Business</span>
+        </button>
+        <button class="skill-tab" data-tab="kpi" type="button">
+          <span class="lang-fr">KPIs &amp; Commerce</span>
+          <span class="lang-en">KPIs &amp; Commerce</span>
         </button>
         <button class="skill-tab" data-tab="tools" type="button">
           <span class="lang-fr">Outils</span>
@@ -2543,17 +2485,17 @@
           </svg> PBIP Versioning · Git / GitHub</div>
 
         <!-- BI & Viz -->
-        <div class="skill-chip" data-scope="bi"><svg class="skill-icon" viewBox="0 0 24 24">
+        <div class="skill-chip" data-scope="pbi-dev" hidden><svg class="skill-icon" viewBox="0 0 24 24">
             <rect x="14" y="2" width="5" height="20" rx="2" fill="#F2C811" />
             <rect x="7.5" y="7" width="5" height="15" rx="2" fill="#F2C811" opacity=".65" />
             <rect x="1" y="12" width="5" height="10" rx="2" fill="#F2C811" opacity=".35" />
           </svg> Power BI</div>
-        <div class="skill-chip" data-scope="bi"><svg class="skill-icon" viewBox="0 0 24 24">
+        <div class="skill-chip" data-scope="pbi-dev" hidden><svg class="skill-icon" viewBox="0 0 24 24">
             <rect x="14" y="2" width="5" height="20" rx="2" fill="#F2C811" />
             <rect x="7.5" y="7" width="5" height="15" rx="2" fill="#F2C811" opacity=".65" />
             <rect x="1" y="12" width="5" height="10" rx="2" fill="#F2C811" opacity=".35" />
           </svg> DAX</div>
-        <div class="skill-chip" data-scope="bi"><svg class="skill-icon" viewBox="0 0 24 24">
+        <div class="skill-chip" data-scope="pbi-dev" hidden><svg class="skill-icon" viewBox="0 0 24 24">
             <rect x="14" y="2" width="5" height="20" rx="2" fill="#F2C811" />
             <rect x="7.5" y="7" width="5" height="15" rx="2" fill="#F2C811" opacity=".65" />
             <rect x="1" y="12" width="5" height="10" rx="2" fill="#F2C811" opacity=".35" />
@@ -2585,6 +2527,24 @@
             <circle cx="5" cy="12" r="1.5" />
             <circle cx="12" cy="5" r="1.5" />
           </svg> Tableau</div>
+        <div class="skill-chip" data-scope="bi"><svg class="skill-icon" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="18" y1="20" x2="18" y2="10" />
+            <line x1="12" y1="20" x2="12" y2="4" />
+            <line x1="6" y1="20" x2="6" y2="14" />
+          </svg> Data Storytelling</div>
+        <div class="skill-chip" data-scope="bi"><svg class="skill-icon" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="18" y1="20" x2="18" y2="10" />
+            <line x1="12" y1="20" x2="12" y2="4" />
+            <line x1="6" y1="20" x2="6" y2="14" />
+          </svg> Dashboard Design</div>
+        <div class="skill-chip" data-scope="bi"><svg class="skill-icon" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="18" y1="20" x2="18" y2="10" />
+            <line x1="12" y1="20" x2="12" y2="4" />
+            <line x1="6" y1="20" x2="6" y2="14" />
+          </svg> UX for Analytics</div>
 
         <!-- Data Engineering -->
         <div class="skill-chip" data-scope="engineering" hidden><img class="skill-icon"
@@ -2674,6 +2634,8 @@
           </svg> Data Automation</div>
 
         <!-- Métier -->
+
+
         <div class="skill-chip" data-scope="business" hidden><svg class="skill-icon" viewBox="0 0 24 24" fill="none"
             stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <path
@@ -2714,13 +2676,133 @@
             <circle cx="5.5" cy="18.5" r="2.5" />
             <circle cx="18.5" cy="18.5" r="2.5" />
           </svg> Supply Chain KPIs</div>
-        <div class="skill-chip" data-scope="business" hidden><svg class="skill-icon" viewBox="0 0 24 24" fill="none"
+        <!-- KPIs & Commerce -->
+        <div class="skill-chip" data-scope="kpi" hidden><svg class="skill-icon" viewBox="0 0 24 24" fill="none"
             stroke="currentColor" stroke-width="2" stroke-linecap="round">
             <line x1="18" y1="20" x2="18" y2="10" />
             <line x1="12" y1="20" x2="12" y2="4" />
             <line x1="6" y1="20" x2="6" y2="14" />
-            <path d="M2 20l20-14" stroke-dasharray="3 3" opacity=".5" />
-          </svg> Sell-in / Sell-out</div>
+          </svg> P&amp;L</div>
+        <div class="skill-chip" data-scope="kpi" hidden><svg class="skill-icon" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="18" y1="20" x2="18" y2="10" />
+            <line x1="12" y1="20" x2="12" y2="4" />
+            <line x1="6" y1="20" x2="6" y2="14" />
+          </svg> NT Sales</div>
+        <div class="skill-chip" data-scope="kpi" hidden><svg class="skill-icon" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="18" y1="20" x2="18" y2="10" />
+            <line x1="12" y1="20" x2="12" y2="4" />
+            <line x1="6" y1="20" x2="6" y2="14" />
+          </svg> Invoiced Net Sales</div>
+        <div class="skill-chip" data-scope="kpi" hidden><svg class="skill-icon" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="18" y1="20" x2="18" y2="10" />
+            <line x1="12" y1="20" x2="12" y2="4" />
+            <line x1="6" y1="20" x2="6" y2="14" />
+          </svg> Taux de marque</div>
+        <div class="skill-chip" data-scope="kpi" hidden><svg class="skill-icon" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="18" y1="20" x2="18" y2="10" />
+            <line x1="12" y1="20" x2="12" y2="4" />
+            <line x1="6" y1="20" x2="6" y2="14" />
+          </svg> Masse de marge</div>
+        <div class="skill-chip" data-scope="kpi" hidden><svg class="skill-icon" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="18" y1="20" x2="18" y2="10" />
+            <line x1="12" y1="20" x2="12" y2="4" />
+            <line x1="6" y1="20" x2="6" y2="14" />
+          </svg> Perfect Store</div>
+        <div class="skill-chip" data-scope="kpi" hidden><svg class="skill-icon" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="18" y1="20" x2="18" y2="10" />
+            <line x1="12" y1="20" x2="12" y2="4" />
+            <line x1="6" y1="20" x2="6" y2="14" />
+          </svg> PDL</div>
+        <div class="skill-chip" data-scope="kpi" hidden><svg class="skill-icon" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="18" y1="20" x2="18" y2="10" />
+            <line x1="12" y1="20" x2="12" y2="4" />
+            <line x1="6" y1="20" x2="6" y2="14" />
+          </svg> Hand Eye</div>
+        <div class="skill-chip" data-scope="kpi" hidden><svg class="skill-icon" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="18" y1="20" x2="18" y2="10" />
+            <line x1="12" y1="20" x2="12" y2="4" />
+            <line x1="6" y1="20" x2="6" y2="14" />
+          </svg> Sell-In</div>
+        <div class="skill-chip" data-scope="kpi" hidden><svg class="skill-icon" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="18" y1="20" x2="18" y2="10" />
+            <line x1="12" y1="20" x2="12" y2="4" />
+            <line x1="6" y1="20" x2="6" y2="14" />
+          </svg> Sell-Out</div>
+        <div class="skill-chip" data-scope="kpi" hidden><svg class="skill-icon" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="18" y1="20" x2="18" y2="10" />
+            <line x1="12" y1="20" x2="12" y2="4" />
+            <line x1="6" y1="20" x2="6" y2="14" />
+          </svg> Data Sharings Enseignes</div>
+        <div class="skill-chip" data-scope="kpi" hidden><svg class="skill-icon" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="18" y1="20" x2="18" y2="10" />
+            <line x1="12" y1="20" x2="12" y2="4" />
+            <line x1="6" y1="20" x2="6" y2="14" />
+          </svg> Nielsen</div>
+        <div class="skill-chip" data-scope="kpi" hidden><svg class="skill-icon" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="18" y1="20" x2="18" y2="10" />
+            <line x1="12" y1="20" x2="12" y2="4" />
+            <line x1="6" y1="20" x2="6" y2="14" />
+          </svg> Externis</div>
+        <div class="skill-chip" data-scope="kpi" hidden><svg class="skill-icon" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="18" y1="20" x2="18" y2="10" />
+            <line x1="12" y1="20" x2="12" y2="4" />
+            <line x1="6" y1="20" x2="6" y2="14" />
+          </svg> Category KPIs</div>
+        <div class="skill-chip" data-scope="kpi" hidden><svg class="skill-icon" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="18" y1="20" x2="18" y2="10" />
+            <line x1="12" y1="20" x2="12" y2="4" />
+            <line x1="6" y1="20" x2="6" y2="14" />
+          </svg> Strat</div>
+        <div class="skill-chip" data-scope="kpi" hidden><svg class="skill-icon" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="18" y1="20" x2="18" y2="10" />
+            <line x1="12" y1="20" x2="12" y2="4" />
+            <line x1="6" y1="20" x2="6" y2="14" />
+          </svg> Accords Produits</div>
+        <div class="skill-chip" data-scope="kpi" hidden><svg class="skill-icon" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="18" y1="20" x2="18" y2="10" />
+            <line x1="12" y1="20" x2="12" y2="4" />
+            <line x1="6" y1="20" x2="6" y2="14" />
+          </svg> E-commerce</div>
+        <div class="skill-chip" data-scope="kpi" hidden><svg class="skill-icon" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="18" y1="20" x2="18" y2="10" />
+            <line x1="12" y1="20" x2="12" y2="4" />
+            <line x1="6" y1="20" x2="6" y2="14" />
+          </svg> Commercial KPIs</div>
+        <div class="skill-chip" data-scope="kpi" hidden><svg class="skill-icon" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="18" y1="20" x2="18" y2="10" />
+            <line x1="12" y1="20" x2="12" y2="4" />
+            <line x1="6" y1="20" x2="6" y2="14" />
+          </svg> Distribution</div>
+        <div class="skill-chip" data-scope="kpi" hidden><svg class="skill-icon" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="18" y1="20" x2="18" y2="10" />
+            <line x1="12" y1="20" x2="12" y2="4" />
+            <line x1="6" y1="20" x2="6" y2="14" />
+          </svg> Merchandising</div>
+        <div class="skill-chip" data-scope="kpi" hidden><svg class="skill-icon" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="18" y1="20" x2="18" y2="10" />
+            <line x1="12" y1="20" x2="12" y2="4" />
+            <line x1="6" y1="20" x2="6" y2="14" />
+          </svg> Trade Marketing</div>
 
         <!-- Outils -->
         <div class="skill-chip" data-scope="tools" hidden><svg class="skill-icon" viewBox="0 0 24 24">
@@ -2939,36 +3021,6 @@
           <span class="lang-fr">Business Intelligence Analyst — Mass Market France</span><span
             class="lang-en">Business Intelligence Analyst — Mass Market France</span>
         </h2>
-
-        <div class="contact-form-card reveal reveal-d2">
-          <div class="contact-form-title">
-            <span class="lang-fr">Envoyez-moi un Email</span>
-            <span class="lang-en">Email Me</span>
-          </div>
-
-          <form id="contactForm" action="https://formsubmit.co/ajax/rbmidolli@gmail.com" method="POST">
-            <!-- FormSubmit Configurations -->
-            <input type="hidden" name="_subject" value="Nouveau message depuis le portfolio Rafael Midolli!">
-            <input type="hidden" name="_template" value="table">
-            <input type="hidden" name="_captcha" value="false">
-
-            <div class="form-group">
-              <input type="text" name="name" class="form-control" placeholder="Votre Nom" required>
-            </div>
-            <div class="form-group">
-              <input type="email" name="email" class="form-control" placeholder="Votre Email" required>
-            </div>
-            <div class="form-group">
-              <textarea name="message" class="form-control" placeholder="Votre Message" required></textarea>
-            </div>
-            <button type="submit" class="btn-submit" id="submitBtn">
-              <span class="lang-fr">Envoyer</span>
-              <span class="lang-en">Send</span>
-            </button>
-            <div id="formStatus"
-              style="display:none; text-align:center; margin-top:16px; font-weight:600; font-size: 0.95rem;"></div>
-          </form>
-        </div>
 
         <div class="contact-btns reveal reveal-d3" style="margin-top: 32px;">
           <button class="btn-contact" id="emailCopyBtn" type="button">
@@ -3342,73 +3394,6 @@
           });
         }, { threshold: 0.25 });
         sqlObs.observe(sqlConsole);
-      }
-
-      // --- AJAX Contact Form ---
-      const contactForm = $('#contactForm');
-      const formStatus = $('#formStatus');
-      const submitBtn = $('#submitBtn');
-
-      if (contactForm && formStatus && submitBtn) {
-
-        // Custom validity messages
-        const formInputs = contactForm.querySelectorAll('input[required], textarea[required]');
-        formInputs.forEach(input => {
-          input.addEventListener('invalid', function (e) {
-            e.preventDefault();
-            const isFr = getLang() === 'fr';
-            if (!e.target.value) {
-              this.setCustomValidity(isFr ? "Veuillez remplir ce champ." : "Please fill out this field.");
-            }
-            // Trigger native tooltip display with custom message
-            this.reportValidity();
-          });
-
-          input.addEventListener('input', function (e) {
-            // Clear custom validity on typing to allow natural re-validation
-            this.setCustomValidity('');
-          });
-        });
-
-        contactForm.addEventListener('submit', async (e) => {
-          e.preventDefault();
-          const isFr = getLang() === 'fr';
-
-          submitBtn.disabled = true;
-          submitBtn.style.opacity = '0.5';
-          formStatus.style.display = 'none';
-
-          try {
-            const formData = new FormData(contactForm);
-            const res = await fetch(contactForm.action, {
-              method: 'POST',
-              body: formData,
-              headers: {
-                'Accept': 'application/json'
-              }
-            });
-
-            if (res.ok) {
-              contactForm.reset();
-              formStatus.textContent = isFr ? 'Message envoyé avec succès !' : 'Message sent successfully!';
-              formStatus.style.color = '#10b981'; // Emerald
-            } else {
-              formStatus.textContent = isFr ? 'Erreur lors de l\'envoi. Veuillez réessayer.' : 'Error sending message. Please try again.';
-              formStatus.style.color = '#ef4444'; // Red
-            }
-          } catch (err) {
-            formStatus.textContent = isFr ? 'Erreur réseau. Veuillez réessayer.' : 'Network error. Please try again.';
-            formStatus.style.color = '#ef4444';
-          }
-
-          formStatus.style.display = 'block';
-          submitBtn.disabled = false;
-          submitBtn.style.opacity = '1';
-
-          setTimeout(() => {
-            formStatus.style.display = 'none';
-          }, 6000);
-        });
       }
 
     })();
