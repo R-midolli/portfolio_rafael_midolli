@@ -8,7 +8,7 @@
     content="Rafael Midolli — Business Analyst orienté data. Basé en France, disponible. 4 ans d'expérience (Retail &amp; Grande Consommation). Portfolio avec case studies, dashboards interactifs et analyses Pareto." />
   <title>Rafael Midolli — Business Analyst</title>
   <link rel="icon"
-    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📊</text></svg>" />
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230e1117'/><text x='50' y='66' font-size='42' font-family='Arial,sans-serif' font-weight='bold' fill='%235b8cff' text-anchor='middle'>RM</text></svg>" />
   <meta property="og:title" content="Rafael Midolli — Business Analyst" />
   <meta property="og:description"
     content="Portfolio Business Analyst — case studies, dashboards interactifs, analyses Pareto." />
@@ -34,9 +34,11 @@
       --text: #f0f2f7;
       --text-muted: #7a8494;
       --accent: #5b8cff;
-      --accent-2: #8b5cf6;
       --accent-glow: rgba(91, 140, 255, .25);
       --border: rgba(255, 255, 255, .08);
+      --glass: rgba(255, 255, 255, .08);
+      --glass-border: rgba(255, 255, 255, .12);
+      --glass-hi: rgba(255, 255, 255, .1);
       --radius: 20px;
       --font-head: 'DM Sans', system-ui, sans-serif;
       --font-body: 'DM Sans', system-ui, sans-serif;
@@ -49,8 +51,10 @@
       --text: #0e1320;
       --text-muted: rgba(14, 19, 32, .70);
       --border: rgba(14, 19, 32, .10);
+      --glass: rgba(255, 255, 255, .55);
+      --glass-border: rgba(14, 19, 32, .1);
+      --glass-hi: rgba(255, 255, 255, .7);
       --accent: #4f7cff;
-      --accent-2: #7b5cff;
       --accent-glow: rgba(91, 140, 255, .25);
     }
 
@@ -102,10 +106,6 @@
       inset: 0;
       z-index: 0;
       pointer-events: none;
-      background:
-        radial-gradient(ellipse 70% 50% at 20% 20%, rgba(91, 140, 255, .12) 0%, transparent 70%),
-        radial-gradient(ellipse 50% 60% at 80% 70%, rgba(139, 92, 246, .10) 0%, transparent 70%),
-        radial-gradient(ellipse 40% 40% at 60% 10%, rgba(91, 140, 255, .06) 0%, transparent 60%);
     }
 
     .bg-grid {
@@ -136,7 +136,7 @@
       left: 0;
       height: 2px;
       width: 0;
-      background: linear-gradient(90deg, var(--accent), var(--accent-2));
+      background: var(--accent);
       z-index: 100;
       transition: width .15s linear;
     }
@@ -153,36 +153,18 @@
     }
 
     .nav.scrolled {
-      background: rgba(14, 17, 23, .7);
-      backdrop-filter: blur(18px);
-      -webkit-backdrop-filter: blur(18px);
+      background: rgba(14, 17, 23, .55);
+      backdrop-filter: blur(20px) saturate(180%);
+      -webkit-backdrop-filter: blur(20px) saturate(180%);
       padding: 10px 0;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      border-bottom: 1px solid rgba(255, 255, 255, .09);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, .08);
     }
 
-    :root[data-theme="light"] .nav.scrolled .logo,
-    :root[data-theme="light"] .nav.scrolled .nav-links a {
-      color: #f0f2f7
-    }
-
-    :root[data-theme="light"] .nav.scrolled .nav-links a:hover {
-      background: rgba(255, 255, 255, .15);
-      color: #fff
-    }
-
-    :root[data-theme="light"] .nav.scrolled .btn-cv,
-    :root[data-theme="light"] .nav.scrolled .theme-toggle,
-    :root[data-theme="light"] .nav.scrolled .lang-toggle {
-      color: #fff;
-      border-color: rgba(255, 255, 255, .3);
-      background: transparent
-    }
-
-    :root[data-theme="light"] .nav.scrolled .btn-cv:hover,
-    :root[data-theme="light"] .nav.scrolled .theme-toggle:hover,
-    :root[data-theme="light"] .nav.scrolled .lang-toggle:hover {
-      background: rgba(255, 255, 255, .2);
-      border-color: transparent
+    :root[data-theme="light"] .nav.scrolled {
+      background: rgba(255, 255, 255, .62);
+      border-bottom: 1px solid rgba(14, 19, 32, .08);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, .7);
     }
 
     .nav-inner {
@@ -229,7 +211,7 @@
       font-weight: 600;
       color: var(--text-muted);
       padding: 8px 14px;
-      border-radius: 999px;
+      border-radius: 8px;
       transition: color .2s, background .2s;
     }
 
@@ -251,9 +233,12 @@
       font-size: .85rem;
       font-weight: 600;
       color: var(--text);
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 999px;
+      background: var(--glass);
+      backdrop-filter: blur(14px) saturate(160%);
+      -webkit-backdrop-filter: blur(14px) saturate(160%);
+      border: 1px solid var(--glass-border);
+      border-radius: 12px;
+      box-shadow: inset 0 1px 0 var(--glass-hi);
       transition: transform .15s ease, background .2s ease, border-color .2s ease;
       display: inline-flex;
       align-items: center;
@@ -327,22 +312,8 @@
       height: 7px;
       border-radius: 50%;
       background: var(--accent);
-      animation: pulse-dot 2s infinite;
     }
 
-    @keyframes pulse-dot {
-
-      0%,
-      100% {
-        opacity: 1;
-        transform: scale(1)
-      }
-
-      50% {
-        opacity: .4;
-        transform: scale(.85)
-      }
-    }
 
     .hero h1 {
       font-family: var(--font-head);
@@ -355,10 +326,7 @@
 
     .hero h1 em {
       font-style: italic;
-      background: linear-gradient(135deg, var(--accent), var(--accent-2));
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
+      color: var(--accent);
     }
 
     .hero-desc {
@@ -381,9 +349,10 @@
       align-items: center;
       gap: 10px;
       padding: 14px 28px;
-      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      background: var(--accent);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, .22);
       color: #fff;
-      border-radius: 999px;
+      border-radius: 12px;
       font-weight: 700;
       font-size: .9rem;
       transition: transform .2s, box-shadow .2s;
@@ -392,7 +361,7 @@
 
     .btn-primary:hover {
       transform: translateY(-2px);
-      box-shadow: 0 12px 32px rgba(91, 140, 255, .35);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, .22), 0 8px 20px rgba(0, 0, 0, .35);
     }
 
     .btn-secondary {
@@ -400,10 +369,13 @@
       align-items: center;
       gap: 10px;
       padding: 14px 28px;
-      background: var(--surface);
+      background: var(--glass);
+      backdrop-filter: blur(14px) saturate(160%);
+      -webkit-backdrop-filter: blur(14px) saturate(160%);
       color: var(--text);
-      border: 1px solid var(--border);
-      border-radius: 999px;
+      border: 1px solid var(--glass-border);
+      border-radius: 12px;
+      box-shadow: inset 0 1px 0 var(--glass-hi);
       font-weight: 700;
       font-size: .9rem;
       transition: background .2s, border-color .2s, transform .2s;
@@ -423,7 +395,6 @@
       overflow: hidden;
       box-shadow: 0 20px 50px rgba(0, 0, 0, .3), 0 0 40px rgba(91, 140, 255, .06);
       backdrop-filter: blur(10px);
-      animation: floaty 10s ease-in-out infinite;
     }
 
     :root[data-theme="light"] .hero-terminal {
@@ -589,17 +560,6 @@
       }
     }
 
-    @keyframes floaty {
-
-      0%,
-      100% {
-        transform: translateY(0)
-      }
-
-      50% {
-        transform: translateY(-10px)
-      }
-    }
 
     /* ========== SECTIONS ========== */
     .section {
@@ -618,8 +578,7 @@
       font-size: .82rem;
       font-weight: 700;
       color: var(--accent);
-      text-transform: uppercase;
-      letter-spacing: .1em;
+      letter-spacing: .02em;
       margin-bottom: 12px;
     }
 
@@ -668,9 +627,7 @@
       font-family: var(--font-head);
       font-size: 2.2rem;
       font-weight: 800;
-      background: linear-gradient(135deg, var(--accent), var(--accent-2));
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
+      color: var(--accent);
       background-clip: text;
       line-height: 1.3;
       margin-bottom: 10px;
@@ -821,8 +778,9 @@
       gap: 8px;
       margin-top: 16px;
       padding: 10px 20px;
-      border-radius: 999px;
-      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      border-radius: 12px;
+      background: var(--accent);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, .22);
       color: #fff;
       font-size: .85rem;
       font-weight: 700;
@@ -831,7 +789,7 @@
 
     .diploma-download:hover {
       transform: translateY(-2px);
-      box-shadow: 0 8px 20px rgba(91, 140, 255, .25);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, .22), 0 8px 20px rgba(0, 0, 0, .3);
     }
 
     /* ========== SQL CONSOLE ========== */
@@ -1103,9 +1061,12 @@
 
     .skill-tab {
       padding: 10px 20px;
-      border-radius: 999px;
-      border: 1px solid var(--border);
-      background: var(--surface);
+      border-radius: 10px;
+      border: 1px solid var(--glass-border);
+      background: var(--glass);
+      backdrop-filter: blur(12px) saturate(160%);
+      -webkit-backdrop-filter: blur(12px) saturate(160%);
+      box-shadow: inset 0 1px 0 var(--glass-hi);
       color: var(--text-muted);
       font-size: .88rem;
       font-weight: 600;
@@ -1116,7 +1077,8 @@
     }
 
     .skill-tab.active {
-      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      background: var(--accent);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, .22);
       color: #fff;
       border-color: transparent;
     }
@@ -1135,8 +1097,10 @@
     .skill-chip {
       padding: 14px;
       border-radius: 12px;
-      background: var(--surface);
-      border: 1px solid var(--border);
+      background: var(--glass);
+      backdrop-filter: blur(8px) saturate(150%);
+      -webkit-backdrop-filter: blur(8px) saturate(150%);
+      border: 1px solid var(--glass-border);
       text-align: center;
       font-size: .86rem;
       font-weight: 600;
@@ -1150,7 +1114,7 @@
     }
 
     .skill-chip:hover {
-      transform: translateY(-3px);
+      transform: translateY(-2px);
       border-color: var(--accent)
     }
 
@@ -1193,9 +1157,9 @@
     }
 
     .project-card:hover {
-      transform: translateY(-6px);
+      transform: translateY(-2px);
       border-color: var(--accent);
-      box-shadow: 0 16px 40px rgba(91, 140, 255, .15);
+      box-shadow: 0 10px 28px rgba(0, 0, 0, .28);
     }
 
     .project-status {
@@ -1203,10 +1167,9 @@
       align-items: center;
       gap: 6px;
       padding: 6px 12px;
-      border-radius: 999px;
-      font-size: .75rem;
+      border-radius: 8px;
+      font-size: .78rem;
       font-weight: 700;
-      text-transform: uppercase;
       margin-bottom: 14px;
     }
 
@@ -1221,7 +1184,6 @@
       height: 6px;
       border-radius: 50%;
       background: currentColor;
-      animation: pulse-dot 2s infinite;
     }
 
     .project-card h3 {
@@ -1260,8 +1222,9 @@
       align-items: center;
       gap: 8px;
       padding: 10px 20px;
-      border-radius: 999px;
-      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      border-radius: 12px;
+      background: var(--accent);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, .22);
       color: #fff;
       font-size: .88rem;
       font-weight: 700;
@@ -1269,8 +1232,8 @@
     }
 
     .btn-case:hover {
-      transform: translateX(4px);
-      box-shadow: 0 8px 20px rgba(91, 140, 255, .25)
+      transform: translateY(-2px);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, .22), 0 8px 20px rgba(0, 0, 0, .3)
     }
 
     /* ========== PROJECT CARD HOVER HINT ========== */
@@ -1348,9 +1311,12 @@
       align-items: center;
       gap: 8px;
       padding: 13px 26px;
-      border-radius: 999px;
-      border: 1px solid var(--border);
-      background: var(--surface);
+      border-radius: 12px;
+      border: 1px solid var(--glass-border);
+      background: var(--glass);
+      backdrop-filter: blur(14px) saturate(160%);
+      -webkit-backdrop-filter: blur(14px) saturate(160%);
+      box-shadow: inset 0 1px 0 var(--glass-hi);
       color: var(--text);
       font-size: .92rem;
       font-weight: 700;
@@ -1368,8 +1334,10 @@
       top: calc(100% + 12px);
       left: 50%;
       transform: translateX(-50%);
-      background: var(--surface);
-      border: 1px solid var(--border);
+      background: var(--glass);
+      backdrop-filter: blur(16px) saturate(170%);
+      -webkit-backdrop-filter: blur(16px) saturate(170%);
+      border: 1px solid var(--glass-border);
       border-radius: 12px;
       padding: 16px;
       box-shadow: 0 8px 24px rgba(0, 0, 0, .3);
@@ -1441,11 +1409,14 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      width: 42px;
-      height: 42px;
+      width: 44px;
+      height: 44px;
       border-radius: 999px;
-      border: 1px solid var(--border);
-      background: var(--surface);
+      border: 1px solid var(--glass-border);
+      background: var(--glass);
+      backdrop-filter: blur(14px) saturate(160%);
+      -webkit-backdrop-filter: blur(14px) saturate(160%);
+      box-shadow: inset 0 1px 0 var(--glass-hi);
       color: var(--text);
       transition: transform .15s ease, background .2s ease, border-color .2s ease;
     }
@@ -1674,10 +1645,6 @@
     .typed-text {
       color: var(--accent);
       font-weight: 800;
-      background: linear-gradient(135deg, var(--accent), var(--accent-2));
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
     }
 
     .cursor {
@@ -1764,7 +1731,8 @@
       padding: 16px;
       border: none;
       border-radius: 12px;
-      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      background: var(--accent);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, .22);
       color: #fff;
       font-family: var(--font-body);
       font-size: 1.05rem;
@@ -1775,7 +1743,7 @@
 
     .btn-submit:hover {
       transform: translateY(-2px);
-      box-shadow: 0 8px 24px rgba(91, 140, 255, 0.3);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, .22), 0 8px 20px rgba(0, 0, 0, .3);
     }
 
     /* ========== EDUCATION TIMELINE ========== */
@@ -1902,6 +1870,29 @@
     :root[data-theme="light"] .form-control {
       background: rgba(255, 255, 255, 0.6);
     }
+    /* ========== LIQUID GLASS: floating surfaces only ========== */
+    /* Glass lives on the nav, toggles, tabs, chips and buttons that float
+       over content — never on content cards, text blocks or images. */
+
+    /* ========== REDUCED MOTION ========== */
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+
+      html {
+        scroll-behavior: auto
+      }
+    }
+
+    @media (max-width: 600px) {
+      .nav.scrolled {
+        backdrop-filter: blur(12px) saturate(160%);
+        -webkit-backdrop-filter: blur(12px) saturate(160%);
+      }
+    }
+
   </style>
   <!-- Google Analytics 4 (GA4) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-Z2ST18JFPN"></script>
@@ -2031,7 +2022,7 @@
               <span class="t-string">"Monétisation de la Data &amp; Gouvernance"</span><span class="t-punct">,</span>
             </div>
             <div class="terminal-line">&nbsp;&nbsp;<span class="t-key">"status"</span><span class="t-punct">:</span>
-              <span class="t-string">"Kimberly-Clark · Mass Market France"</span> <span class="t-comment"># 🚀</span>
+              <span class="t-string">"Kimberly-Clark · Mass Market France"</span> <span class="t-comment">#</span>
             </div>
             <div class="terminal-line"><span class="t-punct">}</span><span class="terminal-cursor"></span></div>
           </div>
@@ -2061,7 +2052,7 @@
               <span class="t-string">"Data Monetization &amp; Governance"</span><span class="t-punct">,</span>
             </div>
             <div class="terminal-line">&nbsp;&nbsp;<span class="t-key">"status"</span><span class="t-punct">:</span>
-              <span class="t-string">"Kimberly-Clark · Mass Market France"</span> <span class="t-comment"># 🚀</span>
+              <span class="t-string">"Kimberly-Clark · Mass Market France"</span> <span class="t-comment">#</span>
             </div>
             <div class="terminal-line"><span class="t-punct">}</span><span class="terminal-cursor"></span></div>
           </div>
@@ -2404,37 +2395,30 @@
 
       <div class="skills-tabs reveal reveal-d2" id="skillsTabs">
         <button class="skill-tab active" data-tab="bi" type="button">
-          <span>📊</span>
           <span class="lang-fr">BI & Viz</span>
           <span class="lang-en">BI & Viz</span>
         </button>
         <button class="skill-tab" data-tab="ai" type="button">
-          <span>🧠</span>
           <span class="lang-fr">IA & GenAI</span>
           <span class="lang-en">AI & GenAI</span>
         </button>
         <button class="skill-tab" data-tab="pbi-dev" type="button">
-          <span>🧩</span>
           <span class="lang-fr">Power BI Developer</span>
           <span class="lang-en">Power BI Developer</span>
         </button>
         <button class="skill-tab" data-tab="engineering" type="button">
-          <span>🧱</span>
           <span class="lang-fr">Data Engineering</span>
           <span class="lang-en">Data Engineering</span>
         </button>
         <button class="skill-tab" data-tab="automation" type="button">
-          <span>⚙️</span>
           <span class="lang-fr">Automatisation</span>
           <span class="lang-en">Automation</span>
         </button>
         <button class="skill-tab" data-tab="business" type="button">
-          <span>📈</span>
           <span class="lang-fr">Métier</span>
           <span class="lang-en">Business</span>
         </button>
         <button class="skill-tab" data-tab="tools" type="button">
-          <span>🛠️</span>
           <span class="lang-fr">Outils</span>
           <span class="lang-en">Tools</span>
         </button>
@@ -2939,27 +2923,6 @@
           </a>
         </article>
 
-        <article class="project-card reveal reveal-d4" style="position: relative; overflow: hidden;">
-          <h3>
-            <span class="lang-fr">Verdão Analytics — Performance & Blessures</span>
-            <span class="lang-en">Verdão Analytics — Performance & Injuries</span>
-          </h3>
-          <p>
-            <span class="lang-fr">Plateforme Big Data pour analyser la performance de l'équipe SE Palmeiras et les risques de blessures, avec XGBoost et CatBoost.</span>
-            <span class="lang-en">Big Data platform analyzing SE Palmeiras squad performance and injury risks, using XGBoost and CatBoost.</span>
-          </p>
-          <div class="project-tags">
-            <span class="project-tag">Python</span>
-            <span class="project-tag">XGBoost</span>
-            <span class="project-tag">CatBoost</span>
-            <span class="project-tag">Supabase</span>
-          </div>
-          <a href="project-verdao-analytics.html" class="btn-case">
-            <span class="lang-fr">Ouvrir le cas</span><span class="lang-en">Open case</span>
-            <span>→</span>
-          </a>
-        </article>
-
       </div>
     </div>
   </section>
@@ -2979,8 +2942,8 @@
 
         <div class="contact-form-card reveal reveal-d2">
           <div class="contact-form-title">
-            <span class="lang-fr">Envoyez-moi un Email 🚀</span>
-            <span class="lang-en">Email Me 🚀</span>
+            <span class="lang-fr">Envoyez-moi un Email</span>
+            <span class="lang-en">Email Me</span>
           </div>
 
           <form id="contactForm" action="https://formsubmit.co/ajax/rbmidolli@gmail.com" method="POST">
