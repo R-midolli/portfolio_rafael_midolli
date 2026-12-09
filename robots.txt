@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://rafaelmidolli.com/sitemap.xml
+Sitemap: https://r-midolli.github.io/portfolio_rafael_midolli/sitemap.xml
