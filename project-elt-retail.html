@@ -11,6 +11,10 @@
   <meta property="og:description"
     content="Pipeline ELT : Python + dbt + PostgreSQL, Star Schema, Power BI. Portfolio Rafael Midolli." />
   <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://r-midolli.github.io/portfolio_rafael_midolli/assets/img/photo_bio.jpg" />
+  <meta property="og:url" content="https://r-midolli.github.io/portfolio_rafael_midolli/project-elt-retail.html" />
+  <link rel="canonical" href="https://r-midolli.github.io/portfolio_rafael_midolli/project-elt-retail.html" />
+  <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon"
     href="data:image/svg+xml,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27><text y=%27.9em%27 font-size=%2790%27>📊</text></svg>" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -19,19 +23,6 @@
     href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;1,700&family=DM+Sans:wght@400;500;600;700&display=swap"
     rel="stylesheet" />
   <link rel="stylesheet" href="assets/css/project.css" />
-  <!-- Google Analytics 4 (GA4) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-Z2ST18JFPN"></script>
-  <script>
-    if (localStorage.getItem('ga_exclude') !== 'true') {
-      window.dataLayer = window.dataLayer || [];
-      function gtag() { dataLayer.push(arguments); }
-      gtag('js', new Date());
-      gtag('config', 'G-Z2ST18JFPN');
-    } else {
-      console.log('GA4 tracking disabled for internal device.');
-    }
-  </script>
-  <!-- End Google Analytics 4 -->
   <style>
     /* Inline specific UI enhancements for this project */
     .metric-value.highlight {
@@ -139,6 +130,7 @@
 </head>
 
 <body>
+  <a class="skip-link" href="#main"><span class="lang-fr">Aller au contenu</span><span class="lang-en">Skip to content</span></a>
   <div class="bg-mesh" aria-hidden="true"></div>
   <div class="bg-grid" aria-hidden="true"></div>
 
@@ -166,7 +158,7 @@
     </div>
   </nav>
 
-  <main class="main">
+  <main class="main" id="main">
     <div class="case-header">
       <div class="case-label">
         <span class="lang-fr">Étude de cas Stratégique</span>
@@ -182,6 +174,7 @@
         <span class="lang-en">Deployment of a "Scalable" Data Architecture (Python/dbt/PostgreSQL) mapping
           ex-distribution margins across £17.7M of complex B2B/B2C transactions.</span>
       </div>
+      <div class="dataset-badge"><span class="lang-fr">Dataset public : <strong>UCI Online Retail</strong></span><span class="lang-en">Public dataset: <strong>UCI Online Retail</strong></span></div>
     </div>
 
     <div class="info-grid">
@@ -228,15 +221,15 @@
           <div class="metric-mini">
             <div class="metric-value highlight">18%</div>
             <div class="metric-label">
-              <span class="lang-fr">Hémorragie (Annulations)</span>
-              <span class="lang-en">Cancellation Bleed</span>
+              <span class="lang-fr">Annulations</span>
+              <span class="lang-en">Cancellations</span>
             </div>
           </div>
           <div class="metric-mini">
             <div class="metric-value success">£17.7M</div>
             <div class="metric-label">
-              <span class="lang-fr">Chiffre d'Affaires Audité</span>
-              <span class="lang-en">Audited Revenue Scope</span>
+              <span class="lang-fr">Chiffre d'affaires du périmètre analysé</span>
+              <span class="lang-en">Revenue in the analysed scope</span>
             </div>
           </div>
         </div>
@@ -347,13 +340,12 @@
             <span class="lang-fr">
               La numérisation des factures en retour isolées "C" (Cancellation) détonne : un gigantesque <span
                 class="insight-highlight warning">gap de ~18% de taux d'échec de commande</span>. Cela indique une
-              hémorragie toxique probable causée par des Back-Orders B2B non remplis et des ruptures nettes chez les
+              perte probable causée par des Back-Orders B2B non remplis et des ruptures nettes chez les
               Master-Wholesalers.
             </span>
             <span class="lang-en">
               Isolating and scanning backward traces labeled via "C" Invoices flags a startling <span
-                class="insight-highlight warning">~18% system-wide order abort rate</span>. This highlights a toxic
-              leakage heavily driven by unfulfilled B2B back-orders or acute out-of-stock scenarios impacting
+                class="insight-highlight warning">~18% system-wide order abort rate</span>. This highlights a leakage heavily driven by unfulfilled B2B back-orders or acute out-of-stock scenarios impacting
               Master-Wholesalers.
             </span>
           </p>
@@ -419,11 +411,11 @@
         <div class="insight-content">
           <p>
             <span class="lang-fr">
-              Le Royaume-Uni vampirise <span class="insight-highlight">à lui seul 80%+ de la rente globale</span>. Le
+              Le Royaume-Uni concentre <span class="insight-highlight">à lui seul 80%+ de la rente globale</span>. Le
               risque d'exposition est flagrant : toute secousse douanière ou locale coupe directement le flux de cash.
             </span>
             <span class="lang-en">
-              The United Kingdom alone vampires <span class="insight-highlight">upward of 80%+ of the overall revenue
+              The United Kingdom alone concentrates <span class="insight-highlight">upward of 80%+ of the overall revenue
                 rent</span>. Risk exposure here is absolutely glaring—any macro or local regulatory shock immediately
               snipes the operational cash flow.
             </span>
@@ -449,12 +441,12 @@
       </h3>
       <p>
         <span class="lang-fr">
-          Outil interactif de type Executive Overview, pensé pour le Comex. Permet d'isoler en continu les marges
+          Outil interactif de type Executive Overview, pensé pour les décideurs. Permet d'isoler en continu les marges
           bénéficiaires directes face au gâchis opérationnel (annulations "C" Invoices). Une transition pure de la
           donnée brute vers de l'Intelligence Financière.
         </span>
         <span class="lang-en">
-          An Executive Overview interactive tool architected for C-Level leadership. Allows continuous isolation of
+          An Executive Overview interactive tool architected for business leadership. Allows continuous isolation of
           direct profit margins vs operational leakage ("C" Invoices). A pure transition of raw relational noise down to
           distilled Financial Intelligence.
         </span>

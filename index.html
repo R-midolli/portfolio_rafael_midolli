@@ -5,14 +5,18 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="description"
-    content="Rafael Midolli — Business Analyst orienté data. Basé en France, disponible. 4 ans d'expérience (Retail &amp; Grande Consommation). Portfolio avec case studies, dashboards interactifs et analyses Pareto." />
-  <title>Rafael Midolli — Business Analyst</title>
+    content="Rafael Midolli — Business Intelligence Analyst | Analytics Engineering &amp; BI Modernisation. Basé en France. 4 ans d'expérience (Retail &amp; Grande Consommation). Portfolio avec case studies, dashboards interactifs et analyses Pareto." />
+  <title>Rafael Midolli — Business Intelligence Analyst | Analytics Engineering &amp; BI Modernisation</title>
   <link rel="icon"
     href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230e1117'/><text x='50' y='66' font-size='42' font-family='Arial,sans-serif' font-weight='bold' fill='%235b8cff' text-anchor='middle'>RM</text></svg>" />
-  <meta property="og:title" content="Rafael Midolli — Business Analyst" />
+  <meta property="og:title" content="Rafael Midolli — Business Intelligence Analyst | Analytics Engineering &amp; BI Modernisation" />
   <meta property="og:description"
-    content="Portfolio Business Analyst — case studies, dashboards interactifs, analyses Pareto." />
+    content="Portfolio Business Intelligence Analyst — case studies, dashboards interactifs, analyses Pareto." />
   <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://r-midolli.github.io/portfolio_rafael_midolli/assets/img/photo_bio.jpg" />
+  <meta property="og:url" content="https://r-midolli.github.io/portfolio_rafael_midolli/" />
+  <link rel="canonical" href="https://r-midolli.github.io/portfolio_rafael_midolli/" />
+  <meta name="twitter:card" content="summary_large_image" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
@@ -654,154 +658,6 @@
       line-height: 1.5;
     }
 
-    .metric-card.clickable:hover {
-      border-color: var(--accent);
-      box-shadow: 0 0 0 1px rgba(91, 140, 255, .1), 0 8px 20px rgba(91, 140, 255, .1);
-    }
-
-    .clickable {
-      cursor: pointer;
-      position: relative;
-    }
-
-    .clickable::after {
-      content: "";
-      position: absolute;
-      bottom: 12px;
-      right: 14px;
-      width: 22px;
-      height: 22px;
-      border-radius: 50%;
-      background: rgba(91, 140, 255, .12);
-      border: 1px solid rgba(91, 140, 255, .25);
-      opacity: 0;
-      transition: opacity .25s ease, transform .2s ease;
-      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%235b8cff' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='9 18 15 12 9 6'/%3E%3C/svg%3E");
-      background-repeat: no-repeat;
-      background-position: center;
-      z-index: 2;
-    }
-
-    .clickable:hover::after {
-      opacity: 1;
-      transform: translateX(2px);
-    }
-
-    .clickable:hover {
-      border-color: var(--accent);
-      box-shadow: 0 0 0 1px rgba(91, 140, 255, .1), 0 8px 20px rgba(91, 140, 255, .1);
-    }
-
-    /* Diploma overlay */
-    .diploma-overlay {
-      position: fixed;
-      inset: 0;
-      z-index: 200;
-      background: rgba(14, 17, 23, .88);
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
-      display: none;
-      align-items: center;
-      justify-content: center;
-      padding: 24px;
-      opacity: 0;
-      transition: opacity .3s ease;
-    }
-
-    .diploma-overlay.show {
-      display: flex;
-      opacity: 1
-    }
-
-    .diploma-card {
-      background: var(--bg);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 28px;
-      max-width: 700px;
-      width: 100%;
-      position: relative;
-      box-shadow: 0 20px 60px rgba(0, 0, 0, .5);
-      text-align: center;
-    }
-
-    :root[data-theme="dark"] .diploma-card {
-      background: #0e1117
-    }
-
-    :root[data-theme="light"] .diploma-card {
-      background: #f6f7fb
-    }
-
-    .diploma-close {
-      position: absolute;
-      top: 16px;
-      right: 16px;
-      width: 36px;
-      height: 36px;
-      border-radius: 50%;
-      border: 1px solid var(--border);
-      background: var(--surface);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 1.3rem;
-      color: var(--text-muted);
-      transition: background .2s, color .2s;
-    }
-
-    .diploma-close:hover {
-      background: var(--surface-hover);
-      color: var(--text)
-    }
-
-    .diploma-title {
-      font-family: var(--font-head);
-      font-size: 1.4rem;
-      font-weight: 800;
-      margin-bottom: 6px;
-    }
-
-    .diploma-subtitle {
-      font-size: .88rem;
-      color: var(--accent);
-      font-weight: 600;
-      margin-bottom: 20px;
-    }
-
-    .diploma-frame {
-      width: 100%;
-      height: min(65vh, 500px);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      overflow: hidden;
-    }
-
-    .diploma-frame iframe {
-      width: 100%;
-      height: 100%;
-      border: 0;
-    }
-
-    .diploma-download {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      margin-top: 16px;
-      padding: 10px 20px;
-      border-radius: 12px;
-      background: var(--accent);
-      box-shadow: inset 0 1px 0 rgba(255, 255, 255, .22);
-      color: #fff;
-      font-size: .85rem;
-      font-weight: 700;
-      transition: transform .2s, box-shadow .2s;
-    }
-
-    .diploma-download:hover {
-      transform: translateY(-2px);
-      box-shadow: inset 0 1px 0 rgba(255, 255, 255, .22), 0 8px 20px rgba(0, 0, 0, .3);
-    }
 
     /* ========== SQL CONSOLE ========== */
     .sql-console {
@@ -1831,23 +1687,13 @@
       }
     }
 
+    .skip-link{position:absolute;left:-9999px;top:0;z-index:999;background:var(--accent);color:#fff;padding:10px 16px;border-radius:0 0 8px 0;font-weight:600;text-decoration:none}
+.skip-link:focus{left:0}
   </style>
-  <!-- Google Analytics 4 (GA4) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-Z2ST18JFPN"></script>
-  <script>
-    if (localStorage.getItem('ga_exclude') !== 'true') {
-      window.dataLayer = window.dataLayer || [];
-      function gtag() { dataLayer.push(arguments); }
-      gtag('js', new Date());
-      gtag('config', 'G-Z2ST18JFPN');
-    } else {
-      console.log('GA4 tracking disabled for internal device.');
-    }
-  </script>
-  <!-- End Google Analytics 4 -->
 </head>
 
 <body>
+  <a class="skip-link" href="#main"><span class="lang-fr">Aller au contenu</span><span class="lang-en">Skip to content</span></a>
   <div class="bg-mesh"></div>
   <div class="bg-grid"></div>
   <div class="scroll-bar" id="scrollBar"></div>
@@ -1882,7 +1728,7 @@
     </div>
   </nav>
 
-  <section class="hero">
+  <section class="hero" id="main">
     <div class="hero-inner">
       <div>
         <div style="display: flex; align-items: center; gap: 16px; margin-bottom: 24px;">
@@ -1890,8 +1736,8 @@
             style="width: 56px; height: 56px; border-radius: 50%; object-fit: cover; border: 2px solid var(--accent); box-shadow: 0 4px 12px rgba(0,0,0,0.15);">
           <div class="pill" style="gap: 8px; margin-bottom: 0;">
             <span class="pill-dot" style="background: #10b981; box-shadow: 0 0 10px rgba(16, 185, 129, 0.4);"></span>
-            <span class="lang-fr" style="font-weight: 600;">BI Analyst · Mass Market France</span>
-            <span class="lang-en" style="font-weight: 600;">BI Analyst · Mass Market France</span>
+            <span class="lang-fr" style="font-weight: 600;">Business Intelligence Analyst · Mass Market France</span>
+            <span class="lang-en" style="font-weight: 600;">Business Intelligence Analyst · Mass Market France</span>
           </div>
         </div>
         <h1 style="font-size: clamp(1.8rem, 3.5vw, 2.5rem); line-height: 1.15; letter-spacing: -0.03em;">
@@ -1911,10 +1757,8 @@
           </span>
         </h1>
         <p class="hero-desc">
-          <span class="lang-fr">J'optimise la performance des entreprises en transformant leurs données complexes en
-            leviers stratégiques rentables.</span>
-          <span class="lang-en">I optimize business performance by transforming complex data into strategic and
-            profitable levers.</span>
+          <span class="lang-fr">Je construis le cockpit décisionnel du Mass Market France et j'automatise le reporting pour transformer la donnée en décisions.</span>
+          <span class="lang-en">I build the Mass Market France decision cockpit and automate reporting to turn data into decisions.</span>
         </p>
         <div class="hero-ctas">
           <a href="#projects" class="btn-primary">
@@ -1942,11 +1786,11 @@
             <div class="terminal-line"><span class="t-var">rafael</span> <span class="t-punct">=</span> <span
                 class="t-punct">{</span></div>
             <div class="terminal-line">&nbsp;&nbsp;<span class="t-key">"rôle"</span><span class="t-punct">:</span> <span
-                class="t-string">"Business Analyst / Data Analyst"</span><span class="t-punct">,</span></div>
+                class="t-string">"Business Intelligence Analyst"</span><span class="t-punct">,</span></div>
             <div class="terminal-line">&nbsp;&nbsp;<span class="t-key">"xp"</span><span class="t-punct">:</span> <span
                 class="t-string">"4 ans · FMCG &amp; Retail Leaders"</span><span class="t-punct">,</span></div>
             <div class="terminal-line">&nbsp;&nbsp;<span class="t-key">"focus"</span><span class="t-punct">:</span>
-              <span class="t-string">"ROI · Profitability · Process Mining"</span><span class="t-punct">,</span>
+              <span class="t-string">"Sell-in/Sell-out · Performance commerciale · Modernisation BI"</span><span class="t-punct">,</span>
             </div>
             <div class="terminal-line">&nbsp;&nbsp;<span class="t-key">"stack"</span><span class="t-punct">:</span>
               <span class="t-punct">[</span><span class="t-string">"Python / SQL"</span><span class="t-punct">,</span>
@@ -1957,7 +1801,7 @@
               <span class="t-string">"Ingénieur + MBA Intelligence Artificielle"</span><span class="t-punct">,</span>
             </div>
             <div class="terminal-line">&nbsp;&nbsp;<span class="t-key">"mission"</span><span class="t-punct">:</span>
-              <span class="t-string">"Monétisation de la Data &amp; Gouvernance"</span><span class="t-punct">,</span>
+              <span class="t-string">"Modernisation BI &amp; Automatisation"</span><span class="t-punct">,</span>
             </div>
             <div class="terminal-line">&nbsp;&nbsp;<span class="t-key">"status"</span><span class="t-punct">:</span>
               <span class="t-string">"Kimberly-Clark · Mass Market France"</span> <span class="t-comment">#</span>
@@ -1972,11 +1816,11 @@
             <div class="terminal-line"><span class="t-var">rafael</span> <span class="t-punct">=</span> <span
                 class="t-punct">{</span></div>
             <div class="terminal-line">&nbsp;&nbsp;<span class="t-key">"role"</span><span class="t-punct">:</span> <span
-                class="t-string">"Business Analyst / Data Analyst"</span><span class="t-punct">,</span></div>
+                class="t-string">"Business Intelligence Analyst"</span><span class="t-punct">,</span></div>
             <div class="terminal-line">&nbsp;&nbsp;<span class="t-key">"xp"</span><span class="t-punct">:</span> <span
                 class="t-string">"4 years · FMCG &amp; Retail Leaders"</span><span class="t-punct">,</span></div>
             <div class="terminal-line">&nbsp;&nbsp;<span class="t-key">"focus"</span><span class="t-punct">:</span>
-              <span class="t-string">"ROI · Profitability · Process Mining"</span><span class="t-punct">,</span>
+              <span class="t-string">"Sell-in/Sell-out · Commercial Performance · BI Modernisation"</span><span class="t-punct">,</span>
             </div>
             <div class="terminal-line">&nbsp;&nbsp;<span class="t-key">"stack"</span><span class="t-punct">:</span>
               <span class="t-punct">[</span><span class="t-string">"Python / SQL"</span><span class="t-punct">,</span>
@@ -1987,7 +1831,7 @@
               <span class="t-string">"Engineering + Artificial Intelligence MBA"</span><span class="t-punct">,</span>
             </div>
             <div class="terminal-line">&nbsp;&nbsp;<span class="t-key">"mission"</span><span class="t-punct">:</span>
-              <span class="t-string">"Data Monetization &amp; Governance"</span><span class="t-punct">,</span>
+              <span class="t-string">"BI Modernisation &amp; Automation"</span><span class="t-punct">,</span>
             </div>
             <div class="terminal-line">&nbsp;&nbsp;<span class="t-key">"status"</span><span class="t-punct">:</span>
               <span class="t-string">"Kimberly-Clark · Mass Market France"</span> <span class="t-comment">#</span>
@@ -2007,62 +1851,34 @@
         <div>
           <div class="bio-title">Rafael Midolli</div>
           <div class="bio-subtitle">
-            <span class="lang-fr">Business Analyst · orienté data</span>
-            <span class="lang-en">Business Analyst · data-driven</span>
+            <span class="lang-fr">Business Intelligence Analyst · orienté data</span>
+            <span class="lang-en">Business Intelligence Analyst · data-driven</span>
           </div>
         </div>
       </div>
       <div class="bio-body">
         <p class="lang-fr">
-          Business Data Analyst avec 4 ans d'expérience en PGC (FMCG) et retail. Ingénieur de formation
+          Business Intelligence Analyst avec 4 ans d'expérience en PGC (FMCG) et retail. Ingénieur de formation
           complété par un MBA en IA &amp; Big Data, j'accompagne les directions opérationnelles dans la structuration de
           leurs décisions stratégiques par la donnée.
         </p>
         <p class="lang-fr">
           Mon approche cible l'impact business : j'audite les process, conçois des pipelines ELT scalables
           et des solutions analytiques avancées pour révéler la déperdition de P&amp;L et
-          optimiser la performance Retail/Supply. Basé en France, disponible immédiatement.
+          optimiser la performance Retail/Supply. Basé en France.
         </p>
 
         <p class="lang-en">
-          Business Data Analyst with 4 years of experience across FMCG and retail leaders. Leveraging an Engineering
-          background and an MBA in AI &amp; Big Data, I partner with C-Level and
+          Business Intelligence Analyst with 4 years of experience across FMCG and retail leaders. Leveraging an Engineering
+          background and an MBA in AI &amp; Big Data, I partner with business and
           operational teams to drive data-centric strategic decisions.
         </p>
         <p class="lang-en">
           My focus is pure business impact: I audit processes and architect scalable ELT pipelines combined
           with advanced analytics to isolate P&amp;L leakage and optimize Retail/Supply
-          performance. Based in France, available immediately.
+          performance. Based in France.
         </p>
       </div>
-    </div>
-  </div>
-
-  <!-- Diploma Overlay -->
-  <div class="diploma-overlay" id="diplomaOverlay">
-    <div class="diploma-card" role="dialog" aria-modal="true">
-      <button class="diploma-close" id="diplomaCloseBtn" type="button" aria-label="Close">×</button>
-      <div class="diploma-title">
-        <span class="lang-fr">MBA Intelligence Artificielle &amp; Big Data</span>
-        <span class="lang-en">MBA Artificial Intelligence &amp; Big Data</span>
-      </div>
-      <div class="diploma-subtitle">
-        <span class="lang-fr">Université de São Paulo (USP) · 2024–2025</span>
-        <span class="lang-en">University of São Paulo (USP) · 2024–2025</span>
-      </div>
-      <div class="diploma-frame">
-        <iframe src="" id="diplomaIframe" loading="lazy"></iframe>
-      </div>
-      <a href="assets/docs/MBA_IA_USP_MIDOLLI_Rafael.pdf" target="_blank" rel="noopener" class="diploma-download">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
-          stroke-linecap="round">
-          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
-          <polyline points="7 10 12 15 17 10" />
-          <line x1="12" y1="15" x2="12" y2="3" />
-        </svg>
-        <span class="lang-fr">Télécharger le diplôme</span>
-        <span class="lang-en">Download diploma</span>
-      </a>
     </div>
   </div>
 
@@ -2154,19 +1970,12 @@
               </thead>
               <tbody>
                 <tr>
-                  <td>Kimberly-Clark</td>
-                  <td><span class="lang-fr">BI Analyst – Mass Market France</span><span class="lang-en">BI Analyst –
+                  <td>Kimberly-Clark (ex-Kenvue)</td>
+                  <td><span class="lang-fr">Business Intelligence Analyst – Mass Market France</span><span class="lang-en">Business Intelligence Analyst –
                       Mass Market France</span></td>
                   <td><span class="s-num">2026</span>–<span class="lang-fr">présent</span><span
                       class="lang-en">present</span></td>
                   <td><span class="s-str">BI · Mass Market · Sell-In/Out</span></td>
-                </tr>
-                <tr>
-                  <td>Kenvue</td>
-                  <td><span class="lang-fr">BI Analyst – Mass Market France</span><span class="lang-en">BI Analyst –
-                      Mass Market France</span></td>
-                  <td><span class="s-num">2026</span></td>
-                  <td><span class="s-str">BI · Mass Market · Consumer Health</span></td>
                 </tr>
                 <tr>
                   <td>Kantar</td>
@@ -2190,14 +1999,13 @@
                 </tr>
                 <tr>
                   <td>Aperam</td>
-                  <td><span class="lang-fr">Stage Market Intelligence</span><span class="lang-en">Market Intelligence
-                      Intern</span></td>
+                  <td><span class="lang-fr">Stagiaire Commercial</span><span class="lang-en">Commercial Intern</span></td>
                   <td><span class="s-num">2019</span>–<span class="s-num">2020</span></td>
                   <td><span class="s-str">Veille · Pricing · Reporting</span></td>
                 </tr>
               </tbody>
             </table>
-            <div class="sql-row-count">(6 <span class="lang-fr">lignes retournées</span><span class="lang-en">rows
+            <div class="sql-row-count">(5 <span class="lang-fr">lignes retournées</span><span class="lang-en">rows
                 returned</span>)</div>
           </div>
         </div>
@@ -2218,7 +2026,7 @@
             <span class="lang-en">Expertise with<br>global leaders</span>
           </div>
           <div class="metric-label">
-            (Kimberly-Clark · Kantar · Colgate · Kenvue)
+            (Kimberly-Clark · Kantar · Colgate)
           </div>
         </div>
 
@@ -2246,7 +2054,7 @@
       <div class="edu-timeline reveal reveal-d2">
 
         <!-- USP -->
-        <div class="edu-card clickable" id="uspCard">
+        <div class="edu-card" id="uspCard">
           <div class="edu-header">
             <img src="assets/img/Usp_logo.svg" alt="USP Logo" class="edu-logo" loading="lazy">
             <div>
@@ -2254,7 +2062,7 @@
                 <span class="lang-fr">Université de São Paulo (USP)</span>
                 <span class="lang-en">University of São Paulo (USP)</span>
               </div>
-              <div class="edu-subtitle">Master MBA Intelligence Artificielle & Big Data</div>
+              <div class="edu-subtitle">MBA Intelligence Artificielle & Big Data</div>
               <div class="edu-date">07/2024 – 12/2025</div>
             </div>
           </div>
@@ -2299,7 +2107,7 @@
         <!-- Google -->
         <div class="edu-card">
           <div class="edu-header">
-            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/google/google-original.svg"
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/google/google-original.svg"
               alt="Google Logo" class="edu-logo google-logo" loading="lazy">
             <div>
               <div class="edu-title">Google</div>
@@ -2309,9 +2117,9 @@
           </div>
           <div class="edu-desc">
             <span class="lang-fr">Certification professionnelle sur les fondamentaux de l'analyse de données :
-              préparation, nettoyage, analyse SQL/R, et visualisation (Tableau).</span>
+              préparation, nettoyage, analyse SQL/R, et visualisation.</span>
             <span class="lang-en">Professional certification on data analytics fundamentals: data preparation, cleaning,
-              SQL/R analysis, and visualization (Tableau).</span>
+              SQL/R analysis, and visualization.</span>
           </div>
         </div>
 
@@ -2369,7 +2177,7 @@
       <div class="skills-grid">
         <!-- IA & GenAI -->
         <div class="skill-chip" data-scope="ai" hidden><img class="skill-icon"
-            src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/google/google-original.svg" alt=""
+            src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/google/google-original.svg" aria-hidden="true" alt=""
             loading="lazy" /> LLMs</div>
         <div class="skill-chip" data-scope="ai" hidden><svg class="skill-icon" viewBox="0 0 24 24" fill="none"
             stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -2394,7 +2202,7 @@
             <polyline points="8 6 2 12 8 18"></polyline>
           </svg> AI Agents</div>
         <div class="skill-chip" data-scope="ai" hidden><img class="skill-icon"
-            src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" alt=""
+            src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/scikitlearn/scikitlearn-original.svg" aria-hidden="true" alt=""
             loading="lazy" /> Machine Learning</div>
         <div class="skill-chip" data-scope="ai" hidden><svg class="skill-icon" viewBox="0 0 24 24" fill="none"
             stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -2501,7 +2309,7 @@
             <rect x="1" y="12" width="5" height="10" rx="2" fill="#F2C811" opacity=".35" />
           </svg> Power Query (M)</div>
         <div class="skill-chip" data-scope="bi"><img class="skill-icon"
-            src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/plotly/plotly-original.svg" alt=""
+            src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/plotly/plotly-original.svg" aria-hidden="true" alt=""
             loading="lazy" /> Plotly</div>
         <div class="skill-chip" data-scope="bi"><svg class="skill-icon" viewBox="0 0 24 24" fill="none"
             stroke="currentColor" stroke-width="2" stroke-linecap="round">
@@ -2515,19 +2323,7 @@
             <line x1="3" y1="9" x2="21" y2="9" />
             <line x1="9" y1="21" x2="9" y2="9" />
           </svg> KPI Reporting</div>
-        <div class="skill-chip" data-scope="bi"><svg class="skill-icon" viewBox="0 0 24 24" fill="none"
-            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="12" cy="12" r="2" fill="currentColor" />
-            <circle cx="19" cy="5" r="1.5" />
-            <circle cx="5" cy="19" r="1.5" />
-            <circle cx="19" cy="19" r="1.5" />
-            <circle cx="5" cy="5" r="1.5" />
-            <circle cx="12" cy="19" r="1.5" />
-            <circle cx="19" cy="12" r="1.5" />
-            <circle cx="5" cy="12" r="1.5" />
-            <circle cx="12" cy="5" r="1.5" />
-          </svg> Tableau</div>
-        <div class="skill-chip" data-scope="bi"><svg class="skill-icon" viewBox="0 0 24 24" fill="none"
+                <div class="skill-chip" data-scope="bi"><svg class="skill-icon" viewBox="0 0 24 24" fill="none"
             stroke="currentColor" stroke-width="2" stroke-linecap="round">
             <line x1="18" y1="20" x2="18" y2="10" />
             <line x1="12" y1="20" x2="12" y2="4" />
@@ -2548,10 +2344,10 @@
 
         <!-- Data Engineering -->
         <div class="skill-chip" data-scope="engineering" hidden><img class="skill-icon"
-            src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt=""
+            src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/python/python-original.svg" aria-hidden="true" alt=""
             loading="lazy" /> Python</div>
         <div class="skill-chip" data-scope="engineering" hidden><img class="skill-icon"
-            src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" alt=""
+            src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/pandas/pandas-original.svg" aria-hidden="true" alt=""
             loading="lazy" /> Pandas</div>
         <div class="skill-chip" data-scope="engineering" hidden><svg class="skill-icon" viewBox="0 0 24 24" fill="none"
             stroke="currentColor" stroke-width="2">
@@ -2566,7 +2362,7 @@
             <path d="M3 12c0 1.66 4.03 3 9 3s9-1.34 9-3" />
           </svg> DuckDB</div>
         <div class="skill-chip" data-scope="engineering" hidden><img class="skill-icon"
-            src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt=""
+            src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/postgresql/postgresql-original.svg" aria-hidden="true" alt=""
             loading="lazy" /> PostgreSQL</div>
         <div class="skill-chip" data-scope="engineering" hidden><svg class="skill-icon" viewBox="0 0 24 24">
             <circle cx="12" cy="12" r="11" fill="#FF694B" />
@@ -2591,8 +2387,8 @@
             <line x1="8.5" y1="5" x2="15.5" y2="5.5" />
           </svg> Data Modeling</div>
         <div class="skill-chip" data-scope="engineering" hidden><img class="skill-icon"
-            src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg"
-            alt="" loading="lazy" /> AWS / Cloud</div>
+            src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/amazonwebservices/amazonwebservices-original-wordmark.svg"
+            aria-hidden="true" alt="" loading="lazy" /> AWS / Cloud</div>
         <div class="skill-chip" data-scope="engineering" hidden><svg class="skill-icon" viewBox="0 0 24 24" fill="none"
             stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <path
@@ -2811,7 +2607,7 @@
               fill="none" />
           </svg> Excel</div>
         <div class="skill-chip" data-scope="tools" hidden><img class="skill-icon"
-            src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt=""
+            src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/git/git-original.svg" aria-hidden="true" alt=""
             loading="lazy" /> Git &amp; GitHub</div>
         <div class="skill-chip" data-scope="tools" hidden><svg class="skill-icon" viewBox="0 0 24 24" fill="none"
             stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -2820,7 +2616,7 @@
             <line x1="9" y1="21" x2="9" y2="9" />
           </svg> Agile (Kanban)</div>
         <div class="skill-chip" data-scope="tools" hidden><img class="skill-icon"
-            src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original.svg" alt=""
+            src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/jira/jira-original.svg" aria-hidden="true" alt=""
             loading="lazy" /> Jira / Trello</div>
         <div class="skill-chip" data-scope="tools" hidden><svg class="skill-icon" viewBox="0 0 24 24" fill="none"
             stroke="currentColor" stroke-width="2">
@@ -2828,7 +2624,7 @@
             <path d="M22 12A10 10 0 0 0 12 2v10z" />
           </svg> SAP (ECC/Ariba)</div>
         <div class="skill-chip" data-scope="tools" hidden><img class="skill-icon"
-            src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/salesforce/salesforce-original.svg" alt=""
+            src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/salesforce/salesforce-original.svg" aria-hidden="true" alt=""
             loading="lazy" /> Salesforce</div>
         <div class="skill-chip" data-scope="tools" hidden><svg class="skill-icon" viewBox="0 0 24 24" fill="none"
             stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -2837,10 +2633,10 @@
             </path>
           </svg> Odoo</div>
         <div class="skill-chip" data-scope="tools" hidden><img class="skill-icon"
-            src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt=""
+            src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/docker/docker-original.svg" aria-hidden="true" alt=""
             loading="lazy" /> Docker</div>
         <div class="skill-chip" data-scope="tools" hidden><img class="skill-icon"
-            src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" alt=""
+            src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/vscode/vscode-original.svg" aria-hidden="true" alt=""
             loading="lazy" /> VS Code</div>
       </div>
     </div>
@@ -2922,9 +2718,9 @@
           <h3><span class="lang-fr">Supply Chain — Performance Livraison</span><span class="lang-en">Supply Chain —
               Delivery Performance</span></h3>
           <p>
-            <span class="lang-fr">Pipeline ETL complet : extraction Python, KPI logistiques (OTIF, late delivery),
+            <span class="lang-fr">Pipeline ETL complet : extraction Python, KPI logistiques (taux de livraison à temps, late delivery),
               analyse des causes de retard, et dashboard Power BI.</span>
-            <span class="lang-en">Complete ETL pipeline: Python extraction, logistics KPIs (OTIF, late delivery), root
+            <span class="lang-en">Complete ETL pipeline: Python extraction, logistics KPIs (on-time delivery rate, late delivery), root
               cause analysis of delays, and Power BI dashboard.</span>
           </p>
           <div class="project-tags">
@@ -3061,9 +2857,8 @@
     </div>
   </section>
 
-  <footer class="footer">© 2026 — Rafael Midolli — Portfolio Business Analyst</footer>
+  <footer class="footer">© 2026 — Rafael Midolli — Portfolio Business Intelligence Analyst</footer>
 
-  <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>
   <script src="assets/js/shared.js"></script>
   <script>
     (function () {
@@ -3279,46 +3074,14 @@
       setCopyHintDefault();
       updateFormPlaceholders();
 
-      // --- MBA diploma overlay ---
-      const uspCard = $('#uspCard');
-      const diplomaOverlay = $('#diplomaOverlay');
-      const diplomaClose = $('#diplomaCloseBtn');
-      const diplomaIframe = $('#diplomaIframe');
-
-      if (uspCard && diplomaOverlay) {
-        uspCard.addEventListener('click', () => {
-          if (diplomaIframe) diplomaIframe.src = 'assets/docs/MBA_IA_USP_MIDOLLI_Rafael.pdf';
-          diplomaOverlay.classList.add('show');
-        });
-        if (diplomaClose) {
-          diplomaClose.addEventListener('click', e => {
-            e.stopPropagation();
-            diplomaOverlay.classList.remove('show');
-            if (diplomaIframe) diplomaIframe.src = '';
-          });
-        }
-        diplomaOverlay.addEventListener('click', e => {
-          if (e.target === diplomaOverlay) {
-            diplomaOverlay.classList.remove('show');
-            if (diplomaIframe) diplomaIframe.src = '';
-          }
-        });
-        document.addEventListener('keydown', e => {
-          if (e.key === 'Escape' && diplomaOverlay.classList.contains('show')) {
-            diplomaOverlay.classList.remove('show');
-            if (diplomaIframe) diplomaIframe.src = '';
-          }
-        });
-      }
-
       // --- TYPING ANIMATION ---
       const typedTextSpanFr = document.getElementById("typed-text-fr");
       const cursorSpanFr = document.getElementById("cursor-fr");
       const typedTextSpanEn = document.getElementById("typed-text-en");
       const cursorSpanEn = document.getElementById("cursor-en");
 
-      const textArrayFr = ["Business Analyst", "Data Analyst"];
-      const textArrayEn = ["Business Analyst", "Data Analyst"];
+      const textArrayFr = ["Business Intelligence Analyst", "Data Analyst"];
+      const textArrayEn = ["Business Intelligence Analyst", "Data Analyst"];
 
       const typingDelay = 100;
       const erasingDelay = 50;

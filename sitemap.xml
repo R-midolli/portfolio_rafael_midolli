@@ -2,34 +2,37 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://r-midolli.github.io/portfolio_rafael_midolli/</loc>
+    <lastmod>2026-12-10</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://r-midolli.github.io/portfolio_rafael_midolli/project-elt-retail.html</loc>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://r-midolli.github.io/portfolio_rafael_midolli/project-retail.html</loc>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://r-midolli.github.io/portfolio_rafael_midolli/project-supply-chain.html</loc>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://r-midolli.github.io/portfolio_rafael_midolli/project-churn.html</loc>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://r-midolli.github.io/portfolio_rafael_midolli/project-churn-standalone.html</loc>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://r-midolli.github.io/portfolio_rafael_midolli/project-france-healthcare.html</loc>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://r-midolli.github.io/portfolio_rafael_midolli/project-pricing.html</loc>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.8</priority>
   </url>
 </urlset>

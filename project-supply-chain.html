@@ -11,6 +11,10 @@
   <meta property="og:description"
     content="Pipeline ETL Python, KPI logistiques, 181K commandes, Power BI. Portfolio Rafael Midolli." />
   <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://r-midolli.github.io/portfolio_rafael_midolli/assets/img/photo_bio.jpg" />
+  <meta property="og:url" content="https://r-midolli.github.io/portfolio_rafael_midolli/project-supply-chain.html" />
+  <link rel="canonical" href="https://r-midolli.github.io/portfolio_rafael_midolli/project-supply-chain.html" />
+  <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon"
     href="data:image/svg+xml,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27><text y=%27.9em%27 font-size=%2790%27>📊</text></svg>" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -19,19 +23,6 @@
     href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;1,700&family=DM+Sans:wght@400;500;600;700&display=swap"
     rel="stylesheet" />
   <link rel="stylesheet" href="assets/css/project.css" />
-  <!-- Google Analytics 4 (GA4) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-Z2ST18JFPN"></script>
-  <script>
-    if (localStorage.getItem('ga_exclude') !== 'true') {
-      window.dataLayer = window.dataLayer || [];
-      function gtag() { dataLayer.push(arguments); }
-      gtag('js', new Date());
-      gtag('config', 'G-Z2ST18JFPN');
-    } else {
-      console.log('GA4 tracking disabled for internal device.');
-    }
-  </script>
-  <!-- End Google Analytics 4 -->
   <style>
     /* Inline specific UI enhancements for this project */
     .metric-value.highlight {
@@ -139,6 +130,7 @@
 </head>
 
 <body>
+  <a class="skip-link" href="#main"><span class="lang-fr">Aller au contenu</span><span class="lang-en">Skip to content</span></a>
   <div class="bg-mesh" aria-hidden="true"></div>
   <div class="bg-grid" aria-hidden="true"></div>
 
@@ -161,7 +153,7 @@
     </div>
   </nav>
 
-  <main class="main">
+  <main class="main" id="main">
     <header class="case-header">
       <div class="case-label">
         <span class="lang-fr">Étude de cas Stratégique</span>
@@ -173,16 +165,17 @@
       </h1>
       <p class="case-subtitle">
         <span class="lang-fr">
-          Pipeline Data automatisé (Python) révélant une hémorragie d'On-Time In-Full (OTIF). Identification des modes
+          Pipeline Data automatisé (Python) révélant un taux de livraison à temps de seulement 45,2 %. Identification des modes
           de transport défaillants (First Class bloquée à 95,3% de retard) et élaboration d'un plan de redressement pour
           le service client.
         </span>
         <span class="lang-en">
-          Automated Data Pipeline (Python) uncovering severe On-Time In-Full (OTIF) bleeding. Identification of failed
+          Automated Data Pipeline (Python) uncovering an on-time delivery rate of only 45.2%. Identification of failed
           carrier layers (First Class stuck at 95.3% late) and formulation of a turnaround plan to rescue customer
           service.
         </span>
       </p>
+      <div class="dataset-badge"><span class="lang-fr">Dataset public : <strong>DataCo Supply Chain (Kaggle) — données synthétiques</strong></span><span class="lang-en">Public dataset: <strong>DataCo Supply Chain (Kaggle) — synthetic data</strong></span></div>
     </header>
 
     <div class="info-grid">
@@ -317,13 +310,13 @@
         <span class="lang-fr">
           Le pipeline convertit la donnée brute <em>DataCo Supply Chain</em> en indicateurs métiers concrets et
           factuels. J'ai modélisé les calculs de dates asynchrones pour en extraire l'écart d'exécution
-          (<code>avg_shipping_gap</code> : 0,6 jours), révélant la dure réalité d'un OTIF (On-Time In-Full) à seulement
-          45,2%.
+          (<code>avg_shipping_gap</code> : 0,6 jours), révélant la dure réalité d'un taux de livraison à temps de seulement
+          45,2 %.
         </span>
         <span class="lang-en">
           The pipeline transforms the raw <em>DataCo Supply Chain</em> dataset into bold, factual business intelligence.
           I modeled asynchronous date logic to extract true operational variance (<code>avg_shipping_gap</code>: 0.6
-          days), uncovering the harsh reality of an On-Time In-Full (OTIF) rate sitting at merely 45.2%.
+          days), uncovering the harsh reality of an on-time delivery rate sitting at merely 45.2%.
         </span>
       </p>
     </section>
@@ -339,8 +332,8 @@
         <h4>
           <span class="insight-icon">🚨</span>
           <span>
-            <span class="lang-fr">Crise Systémique : OTIF à ~45%</span>
-            <span class="lang-en">Systemic Crisis: ~45% OTIF Rate</span>
+            <span class="lang-fr">Crise Systémique : livraison à temps ~45%</span>
+            <span class="lang-en">Systemic Crisis: ~45% On-Time Rate</span>
           </span>
         </h4>
         <div class="insight-content">
@@ -506,13 +499,13 @@
       <p>
         <span class="lang-fr">
           <strong>3. Roadmap Stratégique :</strong> Objectif Q1 : Abaisser la First Class à moins de 40% de retard
-          (quick wins logistiques). Q2 : Casser la barre des 60% OTIF réseau via un audit lourd sur les produits
-          volumineux (Sourcing Golf/Lacrosse). Target Année 2 : 85% d'OTIF normatif.
+          (quick wins logistiques). Q2 : Casser la barre des 60% de livraison à temps réseau via un audit lourd sur les produits
+          volumineux (Sourcing Golf/Lacrosse). Target Année 2 : 85% de livraison à temps.
         </span>
         <span class="lang-en">
           <strong>3. Strategic Turnaround Roadmap:</strong> Q1 Goal: Crash First Class failure rates below 40%
-          (logistical quick wins). Q2 Goal: Breach the 60% network OTIF ceiling by severely auditing bulky SKU
-          operations (Golf/Lacrosse Sourcing). Year 2 Target: Benchmarked 85% OTIF.
+          (logistical quick wins). Q2 Goal: Breach the 60% network on-time delivery ceiling by severely auditing bulky SKU
+          operations (Golf/Lacrosse Sourcing). Year 2 Target: Benchmarked 85% on-time delivery.
         </span>
       </p>
     </section>
